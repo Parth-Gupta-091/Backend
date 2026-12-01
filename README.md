@@ -47,7 +47,6 @@ It includes examples using Express, Flask, FastAPI, Django, databases, APIs and 
 
 | Unit | Major Topics | Code | Documentation |
 |---|---|---|---|
-| **Theory Class 1** | Introductory Backend Development Concepts | [View Class](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Theory/Theory_class1) | [README](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Theory/Theory_class1#readme) |
 | **Unit 1** | Express, Flask, FastAPI, Routing, Templates, Cookies & Sessions | [View Unit](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Theory/Unit1) | [README](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Theory/Unit1#readme) |
 | **Unit 2** | Data Validation, ORM, ODM, PostgreSQL, MongoDB & REST APIs | [View Unit](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Theory/Unit2) | [README](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Theory/Unit2#readme) |
 | **Unit 3** | Express & Django Backend Development, Middleware | [View Unit](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Theory/Unit3) | [README](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Theory/Unit3#readme) |
