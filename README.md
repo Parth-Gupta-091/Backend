@@ -1,7 +1,8 @@
 # Ritkriti Goyal
+
 # Backend Development — Lab & Theory Index
 
-This repository serves as a centralized index for my **Backend Development coursework**, including practical lab experiments and theory implementations.
+This repository serves as a central index for my **Backend Development coursework**, including practical lab experiments and theory implementations.
 
 All source code and detailed documentation are maintained in the main **BackendDevelopment** repository.
 
@@ -11,22 +12,34 @@ All source code and detailed documentation are maintained in the main **BackendD
 
 # 🧪 Backend Development Lab
 
-| Experiment | Topic | Experiment | Documentation |
+The lab work starts with HTML, CSS and JavaScript fundamentals and gradually moves towards server-side development, databases, Django and complete backend applications.
+
+| Experiment | Topic | Code | Documentation |
 |---|---|---|---|
-| **Experiment 1** | HTML5 Web Page — Skincare Hub | [View Experiment 1](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab/Experiment1) | [View README](./Backend%20Lab/Experiment1/) |
-| **Experiment 7 & 8** | ES6 JavaScript To-Do Application | [View Experiment 7 & 8](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab/Experiment7%2C8) | [View README](./Backend%20Lab/Experiment7%2C8/) |
-| **Experiment 12** | Node.js, Express.js & EJS | [View Experiment 12](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab/Experiment12/nodejs-express-lab) | [View README](./Backend%20Lab/Experiment12/nodejs-express-lab/) |
-| **Experiment 12B** | Cookies & Sessions using Express.js | [View Experiment 12B](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab/Experiment12B) | [View README](./Backend%20Lab/Experiment12B/) |
-| **Experiment 13** | MongoDB & Mongoose | [View Experiment 13](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab/Experiment13/mongoose-demo) | [View README](./Backend%20Lab/Experiment13/mongoose-demo/) |
-| **Experiment 15** | Django Todo Application | [View Experiment 15](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab/Experiment15/django_todo_app) | [View README](./Backend%20Lab/Experiment15/django_todo_app/) |
-| **Experiment 15B** | Advanced Django & External API Integration | [View Experiment 15B](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab/Experiment15B) | [View README](./Backend%20Lab/Experiment15B/) |
-| **Exam 01B** | Eisenhower Matrix Todo Application | [View Exam 01B](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab/Exam01B) | [View README](./Backend%20Lab/Exam01B/) |
+| **Experiment 1** | HTML5 Web Page — Skincare Hub | [View Experiment](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab/Experiment1) | [README](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab/Experiment1#readme) |
+| **Experiment 2** | CSS Styling, Selectors & Layouts | [View Experiment](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab/Experiment2) | [README](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab/Experiment2#readme) |
+| **Experiment 3** | Responsive Web Design | [View Experiment](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab/Experiment3) | [README](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab/Experiment3#readme) |
+| **Experiment 4** | Bootstrap & Tailwind CSS | [View Experiment](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab/Experiment4) | [README](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab/Experiment4#readme) |
+| **Experiment 5** | JavaScript Fundamentals | [View Experiment](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab/Experiment5) | [README](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab/Experiment5#readme) |
+| **Experiment 7 & 8** | ES6 JavaScript To-Do Application | [View Experiment](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab/Experiment7%2C8) | [README](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab/Experiment7%2C8#readme) |
+| **Experiment 12** | Node.js, Express.js & EJS | [View Experiment](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab/Experiment12/nodejs-express-lab) | [README](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab/Experiment12/nodejs-express-lab#readme) |
+| **Experiment 12B** | Cookies & Sessions using Express.js | [View Experiment](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab/Experiment12B) | [README](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab/Experiment12B#readme) |
+| **Experiment 13** | MongoDB & Mongoose | [View Experiment](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab/Experiment13/mongoose-demo) | [README](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab/Experiment13/mongoose-demo#readme) |
+| **Experiment 15** | Django Todo Application | [View Experiment](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab/Experiment15/django_todo_app) | [README](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab/Experiment15/django_todo_app#readme) |
+| **Experiment 15B** | Advanced Django & External API Integration | [View Experiment](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab/Experiment15B) | [README](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab/Experiment15B#readme) |
+| **Exam 01B** | Eisenhower Matrix Todo Application | [View Project](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab/Exam01B) | [README](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab/Exam01B#readme) |
+
+➡️ **[View Complete Backend Lab](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab)**
+
+---
 
 # 📚 Backend Development Theory
 
-The **Backend Theory** section contains lecture-wise and unit-wise implementations of the concepts covered throughout the course.
+The **Backend Theory** section contains class-wise and unit-wise implementations of the concepts covered throughout the course.
 
-🔗 **[View Complete Backend Theory Folder](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Theory)**
+It includes examples using Express, Flask, FastAPI, Django, databases, APIs and Docker.
+
+➡️ **[View Complete Backend Theory Folder](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Theory)**
 
 ---
 
@@ -34,11 +47,11 @@ The **Backend Theory** section contains lecture-wise and unit-wise implementatio
 
 | Unit | Major Topics | Link |
 |---|---|---|
-| **Theory Class 1** | Introductory Backend Development Concepts | [View Theory Class 1](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Theory/Theory_class1) |
-| **Unit 1** | Express, Flask, FastAPI, Routing, Templates, Cookies & Sessions | [View Unit 1](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Theory/Unit1) |
-| **Unit 2** | Data Validation, ORM, ODM, PostgreSQL, MongoDB & REST APIs | [View Unit 2](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Theory/Unit2) |
-| **Unit 3** | Express & Django Backend Development, Middleware | [View Unit 3](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Theory/Unit3) |
-| **Unit 4** | Docker & Backend Containerization | [View Unit 4](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Theory/unit4) |
+| **Theory Class 1** | Introductory Backend Development Concepts | [View](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Theory/Theory_class1) |
+| **Unit 1** | Express, Flask, FastAPI, Routing, Templates, Cookies & Sessions | [View](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Theory/Unit1) |
+| **Unit 2** | Data Validation, ORM, ODM, PostgreSQL, MongoDB & REST APIs | [View](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Theory/Unit2) |
+| **Unit 3** | Express & Django Backend Development, Middleware | [View](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Theory/Unit3) |
+| **Unit 4** | Docker & Backend Containerization | [View](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Theory/unit4) |
 
 ---
 
@@ -153,19 +166,21 @@ GET /students
 
 ---
 
-# 🛠️ Technologies Covered
+# 🛠️ Technologies Used
 
-### Languages
+### Frontend
 
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-5-7952B3?logo=bootstrap&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-CSS-06B6D4?logo=tailwindcss&logoColor=white)
 
-### Backend Frameworks
+### Backend
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?logo=express&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
@@ -176,6 +191,8 @@ GET /students
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
 
 ---
 
@@ -183,6 +200,14 @@ GET /students
 
 ```text
 HTML5 & Web Fundamentals
+          ↓
+CSS Styling & Layout
+          ↓
+Responsive Web Design
+          ↓
+Bootstrap & Tailwind CSS
+          ↓
+JavaScript Fundamentals
           ↓
 Modern JavaScript / ES6
           ↓
@@ -192,7 +217,7 @@ Flask & FastAPI
           ↓
 Routing & HTTP
           ↓
-Templates
+Templates & Server-Side Rendering
           ↓
 Cookies & Sessions
           ↓
@@ -215,13 +240,17 @@ Complete Backend Applications
 
 ---
 
-# 📂 Main Repository Structure
+# 📂 Repository Structure
 
 ```text
 BackendDevelopment/
 │
 ├── Backend Lab/
 │   ├── Experiment1/
+│   ├── Experiment2/
+│   ├── Experiment3/
+│   ├── Experiment4/
+│   ├── Experiment5/
 │   ├── Experiment7,8/
 │   ├── Experiment12/
 │   ├── Experiment12B/
@@ -246,15 +275,15 @@ BackendDevelopment/
 
 ### 🧪 [Backend Lab](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Lab)
 
-Practical experiments and complete backend implementations.
+Practical experiments ranging from web fundamentals to complete backend applications.
 
 ### 📚 [Backend Theory](https://github.com/ritkritig/BackendDevelopment/tree/master/Backend%20Theory)
 
-Unit-wise theory implementations, demonstrations and backend concepts.
+Unit-wise implementations and examples for the concepts covered in class.
 
-### 💻 [Complete BackendDevelopment Repository](https://github.com/ritkritig/BackendDevelopment)
+### 💻 [BackendDevelopment Repository](https://github.com/ritkritig/BackendDevelopment)
 
-Complete source code, documentation and coursework.
+Complete source code and documentation for the coursework.
 
 ---
 
