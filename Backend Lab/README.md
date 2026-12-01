@@ -2,7 +2,7 @@
 
 A collection of hands-on experiments and practical implementations completed as part of the **Backend Development Lab**.
 
-This folder documents the practical progression from **web fundamentals and modern JavaScript** to **server-side development, templating, state management, database integration, Django applications, APIs, and full-stack backend projects**.
+This folder documents the practical progression from **web fundamentals, CSS, responsive design, and modern JavaScript** to **server-side development, templating, state management, database integration, Django applications, APIs, and full-stack backend projects**.
 
 ---
 
@@ -10,9 +10,9 @@ This folder documents the practical progression from **web fundamentals and mode
 
 The Backend Development Lab focuses on learning backend concepts through practical implementation.
 
-Rather than working with a single framework, the experiments explore different parts of backend development using technologies such as **Node.js, Express.js, EJS, MongoDB, Mongoose, Django, SQLite, HTML5, CSS3, and JavaScript**.
+Rather than working with a single framework, the experiments explore different parts of web and backend development using technologies such as **HTML5, CSS3, Bootstrap, Tailwind CSS, JavaScript, Node.js, Express.js, EJS, MongoDB, Mongoose, Django, and SQLite**.
 
-The experiments gradually move from client-side web fundamentals to complete server-side applications with routing, databases, sessions, APIs, and persistent data.
+The experiments gradually move from frontend web fundamentals to complete server-side applications with routing, databases, sessions, APIs, and persistent data.
 
 ---
 
@@ -21,6 +21,10 @@ The experiments gradually move from client-side web fundamentals to complete ser
 | Experiment | Topic | Key Concepts / Technologies |
 |---|---|---|
 | **Experiment 1** | HTML5 Web Page | Semantic HTML, forms, tables, multimedia, accessibility |
+| **Experiment 2** | CSS Styling & Layout | Inline, internal & external CSS, selectors, Flexbox, Grid, transitions, animations |
+| **Experiment 3** | Responsive Web Design | Media queries, CSS Grid, Flexbox, responsive layouts |
+| **Experiment 4** | Bootstrap & Tailwind CSS | Bootstrap grid, components, Tailwind utilities, responsive frameworks |
+| **Experiment 5** | JavaScript Fundamentals | Arrays, objects, functions, string methods, data operations |
 | **Experiment 7 & 8** | JavaScript Todo Application | ES6, classes, DOM, event handling, array methods |
 | **Experiment 12** | Node.js & Express | Routing, HTTP methods, parameters, JSON, EJS |
 | **Experiment 12B** | Cookies & Sessions | Express Session, Cookie Parser, state management |
@@ -55,6 +59,169 @@ The first experiment establishes the web foundation required for backend develop
 - Accessibility and SEO-friendly structure
 
 The experiment demonstrates how structured frontend data and forms can later interact with backend servers.
+
+---
+
+# 🔹 Experiment 2 — CSS Styling & Layout
+
+Experiment 2 introduces **CSS3 styling techniques** used to control the appearance, structure, and visual behavior of webpages.
+
+The experiment is divided into multiple parts demonstrating different CSS concepts.
+
+### Concepts Covered
+
+- External CSS
+- Internal CSS
+- Inline CSS
+- CSS selectors
+- Universal selector
+- Element/type selector
+- Class selector
+- ID selector
+- Descendant selector
+- Child selector
+- Adjacent sibling selector
+- General sibling selector
+- Attribute selector
+- Pseudo-classes
+- Pseudo-elements
+- Flexbox
+- CSS Grid
+- Responsive layouts
+- CSS transitions
+- CSS animations
+- `@keyframes`
+- Bounce, pulse, spin and slide effects
+
+The experiment demonstrates different ways of applying CSS before progressing toward modern layouts, transitions, and animations.
+
+---
+
+# 🔹 Experiment 3 — Responsive Web Design
+
+Experiment 3 focuses on designing a **responsive webpage** that automatically adjusts according to the available screen size.
+
+### Concepts Covered
+
+- Responsive web design
+- CSS media queries
+- Responsive breakpoints
+- CSS Grid
+- Flexbox
+- Responsive navigation
+- Card-based layouts
+- Desktop layouts
+- Tablet layouts
+- Mobile layouts
+
+### Responsive Behaviour
+
+The webpage uses:
+
+- **3-column layout** for larger desktop screens
+- **2-column layout** for tablet screens
+- **1-column layout** for mobile screens
+- Vertical navigation on smaller devices
+
+The experiment demonstrates how a single webpage can provide an effective user experience across multiple screen sizes without requiring separate versions of the website.
+
+---
+
+# 🔹 Experiment 4 — Bootstrap & Tailwind CSS
+
+Experiment 4 explores responsive webpage development using two popular CSS frameworks: **Bootstrap** and **Tailwind CSS**.
+
+## Part A — Bootstrap
+
+The first implementation uses **Bootstrap 5** to build a responsive webpage.
+
+### Concepts Practiced
+
+- Bootstrap containers
+- Bootstrap Grid System
+- Responsive navbar
+- Collapsible navigation
+- Cards
+- Buttons
+- Responsive images
+- Rows and columns
+- Spacing utilities
+- Typography utilities
+- Responsive breakpoints
+
+Bootstrap provides predefined components and classes that allow responsive interfaces to be developed quickly.
+
+## Part B — Tailwind CSS
+
+The second implementation creates a responsive webpage using **Tailwind CSS**.
+
+### Concepts Practiced
+
+- Utility-first CSS
+- Flexbox
+- CSS Grid
+- Responsive utility classes
+- Responsive breakpoints
+- Spacing utilities
+- Typography utilities
+- Background and text utilities
+- Rounded corners
+- Shadows
+- Hover effects
+
+The experiment demonstrates the difference between Bootstrap's **component-based approach** and Tailwind's **utility-first approach**.
+
+---
+
+# 🔹 Experiment 5 — JavaScript Fundamentals
+
+Experiment 5 introduces fundamental **JavaScript programming concepts** used to add logic and dynamic behaviour to webpages.
+
+### Concepts Covered
+
+- JavaScript arrays
+- JavaScript objects
+- Functions
+- Function parameters
+- Return values
+- String manipulation
+- `toUpperCase()`
+- `toLowerCase()`
+- `split()`
+- Array `push()`
+- Adding data
+- Reading data
+- Updating data
+- Object property manipulation
+- Browser developer console
+
+### Array Operations
+
+Basic operations are performed on JavaScript arrays, including:
+
+- Creating arrays
+- Accessing values
+- Adding elements
+- Updating elements
+
+### Object Operations
+
+JavaScript objects are used to store information as key-value pairs.
+
+The experiment demonstrates:
+
+- Creating objects
+- Accessing object properties
+- Adding new properties
+- Updating existing properties
+
+### Functions and Strings
+
+Reusable functions are created using parameters and return values.
+
+Common string methods are also demonstrated to manipulate text.
+
+The output of the programs can be inspected using the **browser developer console**.
 
 ---
 
@@ -347,7 +514,7 @@ The dashboard displays tasks using a **2 × 2 Eisenhower Matrix layout**.
                 │
        ┌────────┴────────┐
        ▼                 ▼
-  Express Routes      EJS Views
+ Express Routes      EJS Views
        │                 │
        ▼                 ▼
  Business Logic      HTML Response
@@ -370,6 +537,32 @@ Backend Lab/
 │
 ├── Experiment1/
 │   ├── index.html
+│   └── README.md
+│
+├── Experiment2/
+│   ├── PartA/
+│   ├── PartB/
+│   ├── PartC/
+│   ├── PartD/
+│   ├── PartE/
+│   ├── PartF/
+│   └── README.md
+│
+├── Experiment3/
+│   ├── index.html
+│   └── README.md
+│
+├── Experiment4/
+│   ├── PartA/
+│   │   └── index.html
+│   ├── PartB/
+│   │   └── index.html
+│   └── README.md
+│
+├── Experiment5/
+│   ├── index.html
+│   ├── script.js
+│   ├── script2.js
 │   └── README.md
 │
 ├── Experiment7,8/
@@ -436,6 +629,16 @@ Backend Lab/
 ![HTML5](https://img.shields.io/badge/HTML5-orange?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-blue?logo=css3&logoColor=white)
 
+### Frontend & Styling
+
+![Bootstrap](https://img.shields.io/badge/Bootstrap-5-purple?logo=bootstrap&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-Utility_First-blue?logo=tailwindcss&logoColor=white)
+
+- Responsive Web Design
+- CSS Grid
+- Flexbox
+- Media Queries
+
 ### Backend
 
 ![Node.js](https://img.shields.io/badge/Node.js-Backend-green?logo=node.js&logoColor=white)
@@ -459,12 +662,38 @@ Backend Lab/
 
 ---
 
-# 🧠 Core Backend Concepts Practiced
+# 🧠 Core Concepts Practiced
 
 Across these experiments, the lab covers:
 
-- Web application fundamentals
+### Web Fundamentals
+
+- HTML5
+- Semantic HTML
+- Forms and multimedia
+- CSS styling
+- CSS selectors
+- Flexbox
+- CSS Grid
+- Responsive web design
+- Media queries
+- Bootstrap
+- Tailwind CSS
+
+### JavaScript
+
+- JavaScript fundamentals
+- Arrays and objects
+- Functions
+- String methods
 - Modern JavaScript / ES6
+- Classes
+- Array methods
+- DOM manipulation
+- Event handling
+
+### Backend Development
+
 - Client–server architecture
 - Node.js runtime
 - Express server development
@@ -480,6 +709,9 @@ Across these experiments, the lab covers:
 - Sessions
 - State management
 - Authentication basics
+
+### Databases & Frameworks
+
 - NoSQL databases
 - MongoDB
 - Mongoose ODM
@@ -499,6 +731,18 @@ Across these experiments, the lab covers:
 
 ```text
 HTML5 & Web Fundamentals
+          │
+          ▼
+CSS Styling & Layout
+          │
+          ▼
+Responsive Web Design
+          │
+          ▼
+Bootstrap & Tailwind CSS
+          │
+          ▼
+JavaScript Fundamentals
           │
           ▼
 Modern JavaScript / ES6
@@ -537,7 +781,26 @@ Full Backend Applications
 
 Because the lab contains projects built using different technologies, setup depends on the experiment.
 
-### Node.js / Express Projects
+## HTML, CSS & JavaScript Experiments
+
+For the frontend experiments, navigate to the required experiment directory and open its `index.html` file in a modern web browser.
+
+These include:
+
+```text
+Experiment1
+Experiment2
+Experiment3
+Experiment4
+Experiment5
+Experiment7,8
+```
+
+Some experiments, such as the Bootstrap and Tailwind implementations, may require an internet connection when external libraries are loaded through a CDN.
+
+---
+
+## Node.js / Express Projects
 
 Navigate to the required project directory:
 
@@ -559,7 +822,9 @@ Then open:
 http://localhost:3000
 ```
 
-### Django Projects
+---
+
+## Django Projects
 
 Navigate to the directory containing `manage.py` and run:
 
@@ -584,6 +849,15 @@ Through these experiments, the lab develops practical understanding of how moder
 
 The implementations demonstrate how to:
 
+- Structure webpages using semantic HTML5
+- Style webpages using CSS3
+- Create layouts using Flexbox and CSS Grid
+- Build responsive webpages using media queries
+- Use Bootstrap for component-based responsive development
+- Use Tailwind CSS for utility-first styling
+- Work with JavaScript arrays, objects, functions, and strings
+- Apply modern JavaScript and ES6 concepts
+- Manipulate the DOM and handle browser events
 - Build and structure web applications
 - Develop servers using Node.js and Express
 - Process HTTP requests and form data
@@ -595,14 +869,15 @@ The implementations demonstrate how to:
 - Implement CRUD operations
 - Organize applications using routes, models, views, and templates
 - Handle APIs and external data
-- Combine backend technologies into complete working applications
+- Combine frontend and backend technologies into complete working applications
 
 ---
 
 ## 📖 Course
 
-**Backend Development Lab**  
-Practical implementations covering web development, server-side programming, databases, APIs, state management, and backend frameworks.
+**Backend Development Lab**
+
+Practical implementations covering **web development, responsive design, JavaScript, server-side programming, databases, APIs, state management, and backend frameworks**.
 
 ---
 
@@ -610,4 +885,4 @@ Practical implementations covering web development, server-side programming, dat
 
 **Ritkriti Goyal**
 
-This repository represents hands-on coursework and experimentation carried out while learning and applying backend development concepts.
+This repository represents hands-on coursework and experimentation carried out while learning and applying web and backend development concepts.
