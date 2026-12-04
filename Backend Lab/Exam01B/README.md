@@ -382,7 +382,7 @@ Make sure the following are installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/ritkritig/BackendDevelopment.git
+git clone https://github.com/tanvig/BackendDevelopment.git
 ```
 
 Navigate to the project:
@@ -563,6 +563,6 @@ This project demonstrates the integration of **Node.js, Express.js, EJS, MongoDB
 
 ## 👩‍💻 Author
 
-**Ritkriti Goyal**
+**tanvi Goyal**
 
 Backend Development Lab Project

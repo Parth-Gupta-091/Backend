@@ -638,6 +638,6 @@ After completing this experiment, I was able to:
 
 ## 👩‍💻 Author
 
-**Ritkriti Goyal**
+**tanvi Goyal**
 
 Backend Development Lab — Experiment 7 & 8
